@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	    <link href = "styles.css" type = "text/css" rel = "stylesheet">
+	    <!--This will give a title in the browser-->
+	    <title>Binary</title>
+	</head>
+
+	<body id = "blue">
+		<div> 
+	        <ul>
+	        <!--This part generates the navigation bar-->
+	            <li><a class = "bar" href= "index.html">Home</a></li>
+                <li><a class = "bar" href= "binary.html">Binary</a></li>
+                <li><a class = "bar" href= "hexadecimal.html">Hexadecimal</a></li>
+                <li><a class = "bar" href= "binToHex.html">Binary to Hex</a></li>
+	        </ul>
+	    </div>
+	    
+	    <h1 id = "center">Binary System</h1>
+	    
+	    <h2 id = "center">What is Binary?</h2>
+	    <p>
+	        As said before binary is a numerical system that is useful to many computers. This system only uses the values 0 and 1 which 
+	        means on and off. Since this system only uses the the numbers 0 and 1 the base of the system is 2. The base will later be useful
+	        for convertions to decimal and from decimal to binary.
+	    </p>
+	    
+	    <h2 id = "center">How do we use it?</h2>
+	    <p>
+	        Binary is a system that has been most associated to breaking apart information. We usually use it to order a device to display or do something.
+	        For example, when you type in a letter these characters have specific decimal values the correspond with the letter. The computer then processes
+	        the value and converts it into binary and displays the character within seconds. You could also use it as a secret code when sending messages although
+	        it wouldn't be such a good idea because many people know how to read binary, but you could comunicate if you wanted to. In the most part binary is basically 
+	        used to process and simplify information.
+	    </p>
+	    
+	    <h2 id = "center"> Why is it important?</h2>
+	    <p>
+	        This system is important for computers. Every thing a computer can do is read in binary. This code of binary is usually stored as bits.
+	        These bits can store 8 values that are 0's and 1's which are later used as data storage. For example 8 bits is a byte, 1024 bytes are kilobytes
+	        and 1024 kilobytes make up a megabyte. So we can conclude that binary plays an importamt role in memory or data storage and that is a form of abstraction
+	        for computers to execute a task.
+	    </p>
+	    <hr>
+	    <h2 id = "center">Binary to Decimal</h2>
+	    <p>
+	        To convert the decimal values to binary values you must follow the following steps:
+	    </p>
+	    
+	    <img id = "wrapText" src = "https://codehs.com/uploads/e9fa5688d7f533e083e62ff42d039c53" width = "400px" height = "250px" border = "2pt">
+	    <ol>
+            <li>Get your bit.</li>
+            <li>From right to left count starting form 0.</li>
+            <li>The numbers that you counted will be the exponent for base 2.</li>
+            <li>Apply the exponent to all bases and add all the values.</li>
+            <li>You have the decimal value.</li>
+        </ol>
+        <p> For example if you want to covert 1010011 to decimal you would do the followoing for the ones and zeroes</p>
+        <p>1   0   1   0   0  1   1</p>
+        <p>
+            2^6 + 0 + 2^4 + 0 + 0 + 2^1 + 2^0 = 83
+        </p>
+        <br>
+        <br>
+        <br>
+        <hr>
+        <h2 id = "center">Decimal to Binary</h2>
+        <p>
+            This process is far more simple if you follow the steps.
+        </p>
+        <img id = "wrapText" src = "https://codehs.com/uploads/6f3e6b7c59f7b44b2dc830f9bc452279" width = "350px" height = "350px" border = "2pt">
+        <ol>
+            <li>Choose your decimal value.</li>
+            <li>Then divide by 2 until you get to 0.</li>
+            <li>Write down the remainders.</li>
+            <li>Then put the remaiders in order from bottom to top.</li>
+            <li>You have the binary value.</li>
+        </ol>
+        <p>For example to convert 23 to binary you would do the following</p>
+        <p>23/2 = 11  wiht remainder 1 </p>
+        <p> 11/2 = 5 remainder 1</p>
+        <p> 5/2 = 2 remainder 1</p>
+        <p> 2/2 = 1 remainder 0</p>
+        <p> 1/2 =  0 remainder 1</p>
+        <p> The final binary number will be 10111 starting for bottom to top</p>
+	    <br>
+	    <!--This is the footer-->
+	    <div class = "footer">Oswaldo Cortes © 2019</div>
+	</body>
+</html>

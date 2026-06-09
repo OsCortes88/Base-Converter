@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	    <link href = "styles.css" type = "text/css" rel = "stylesheet">
+        <!--This will give a title in the browser-->
+        <title>Binary to Hex</title>
+	</head>
+
+	<body id = "other">
+		<div> 
+	        <ul>
+	        <!--This part generates the navigation bar-->
+	            <li><a class = "bar" href= "index.html">Home</a></li>
+                <li><a class = "bar" href= "binary.html">Binary</a></li>
+                <li><a class = "bar" href= "hexadecimal.html">Hexadecimal</a></li>
+                <li><a class = "bar" href= "binToHex.html">Binary to Hex</a></li>
+	        </ul>
+	    </div>
+	    
+	    <h1 id = "center" >Binary to Hexadecimal</h1>
+	    <h2 id = "center">Why do we need to know it?</h2>
+	    <P>
+	        We need to know binary to hexadecimal because it help us simplify binary code. This means that we can understand
+	        computer instructions fairly easier. Alsi it is chorte to write and process decimal values rather than using binary.
+	        We also need it to better understand computer processing.
+	    </P>
+	    
+	    <h2 id = "center">Why is it important?</h2>
+	    <p>
+	        The conversion of binary to hexadecimal is important to reduce bits of information into shorter strand values.
+	        As mentionded before it is also important to recognize RGB color. So the hexadecimal is important for us to interact with the
+	        computer more easily.
+	    </p>
+	    <hr>
+	    <h2 id = "center">Hexadecimal to Binary</h2>
+	    <p> In order to make this conversion happen follow the instructions below.</p>
+	    <img id = "wrapText" src = "https://codehs.com/uploads/ac302e2664f2226006ec7c2012c6aaf5" width = "300px" height = "250px">
+	    
+	    <ol>
+	        <li>Get your hexadecimal value,</li>
+	        <li>Seperate each numbers and change the letters to their numbers.</li>
+	        <li>Once they are seperated covert each value useing the modulus technique.(Note that the binary value has to have 4 digits)</li>
+	        <li>Join all the binary values you found together, with the final result being 16 digits long.</li>
+	    </ol>
+	    
+	    <p>For example, lets convert 4D21 to binary</p>
+	    <p>4 14 2 1</p>
+	    <p>0100      1110     0010     0001</p>
+	    <p>Binary value: 0100111000100001</p>
+	    <br>
+	    <hr>
+	    <h2 id = "center">Binary to Hexadecimal</h2>
+	    <p>To covert to hexadecimal it will be very similar.</p>
+	    <img id = "wrapText" src = "https://codehs.com/uploads/c9035f52f16ddc201416d2ce0fa8e663" width = "320px" height = "300px">
+	    <ol>
+	        <li>Seperate the binary into sections with 4 digits.</li>
+	        <li>Then use the base 2 for the parts that have 1.</li>
+	        <li>Add the values together in their own sections.</li>
+	        <li>If the numbers are 10-15 then use the letters.</li>
+	        <li>Join the values together to get the hexadecimal.</li>
+	    </ol>
+	    <p> For example, lets convert 0111001011010011</p>
+	    <p>0111 0010 1101 0011</p>
+	    <p>(2^2 + 2^1 + 2^0) (2^1) (2^3 + 2^2 + 2^0) (2^1 + 2^0)</p>
+	    <p>(7) (2) (13) (3)</p>
+	    <p>Hexadecimal value: 72D3</p>
+	    <br>
+	    <!--This is the footer-->
+	    <div class = "footer">Oswaldo Cortes © 2019</div>
+	</body>
+</html>

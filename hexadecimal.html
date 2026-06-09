@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	    <link href = "styles.css" type = "text/css" rel = "stylesheet">
+	    <!--This will give a title in the browser-->
+	    <title>Hexadecimal</title>
+	</head>
+
+	<body id = "green">
+		<div> 
+	        <ul>
+	        <!--This part generates the navigation bar-->
+	            <li><a class = "bar" href= "index.html">Home</a></li>
+                <li><a class = "bar" href= "binary.html">Binary</a></li>
+                <li><a class = "bar" href= "hexadecimal.html">Hexadecimal</a></li>
+                <li><a class = "bar" href= "binToHex.html">Binary to Hex</a></li>
+	        </ul>
+	    </div>
+    <h1 id = "center" >Hexadecimal System</h1>
+    
+    <h2 id = "center">What is Hexadecimal?</h2>
+    <p>
+        Hexadecimal is another numerical system that is used. This system includes the values 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F. The letters that were included represent numbers.
+        The A represents 10, B represents 11, C represents 12 and so on. These values when arranged properly are used to simplify binary for humans.
+    </p>
+    <h2 id = "center">How do we use it?</h2>
+    <p>
+        If you have used adobe illustrator you may have noticed that when you select a color this color
+        has a specific valu with it. These values usaually start in this format #39FF0E. The first 2 digits represent red then the next pair represent green and the last represents blue.
+        The maximum values each pair can reach is 255 which stands for the intensity of the color, 255 being the highest intensity.
+    </p>
+    <h2 id = "center"> Why is it important?</h2>
+    <p> 
+        This sytem is important to computer when dispaying images that have RGB colors. It is also important for humans since it makes it easier for us to read binary.
+        This allows us to understand and break apart the computers problems into simplier numerical values.
+    </p>
+    <hr>
+    <h2 id = "center">Hexadecimal to decimal</h2>
+    <p>To convert the hexadecimal values to decimal values you must follow the following steps:</p>
+    <img id = "wrapText" src = "https://codehs.com/uploads/39c44449b910c34572ca9382e5ca8c3c" width = "350px">
+    <ol>
+        <li>From right to left count the degree starting with 0 to the base of 16.</li>
+        <br>
+        <li>Multiply the base with the value in the hexadecimal.</li>
+        <br>
+        <li>Add all the vales together.</li>
+        <br>
+        <li>You have your decimal value</li>
+    </ol>
+    
+    <p>As an example, lets try to convert the hexadecimal value to a decimal value</p>
+    <P>Value: 3A5</P>
+    <p>(16^2 x 3) + (16^1 x 10) + (16^0 x 5)</p>
+    <p>(256 x 3) + (16 x 10) + (1 x 5)</p>
+    <p>768 + 160 + 5 = 933</p>
+    <p>Decimal Value: 933</p>
+    <hr>
+    <h2 id = "center">Decimal to Hexa Decimal</h2>
+    <p>
+        This process is very similar to the conversion of binary but instead of dividing by 2 you will divide by 16. Also the remainder will now range from 0 to 15.
+        Follow these simple instructions.
+    </p>
+    <img id = "wrapText" src = "https://codehs.com/uploads/a828fdf9c910862e2bed5a253d477171" width = "400px" height = "250px">
+    <ol>
+        <li>Get you decimal value.</li>
+        <li>Divide the value by 16 and record the remainder (Note if the remainder is from 0-15 inclusive use the letters A-F inclusive)</li>
+        <li>Put the remainder in order from bottom to top</li>
+        <li>You have your hexadecimal value</li>
+    </ol>
+    <vr>
+    <p>As an example, lets try to covert a decimal value to hexadecimal</p>
+    <p>Decimal Value: 251</p>
+    <p>251/16 = 15 remainder B</p>
+    <p>15/16 = 0 remainder F</p>
+    <p>The final hexadecimal value is FB starting from bottom to top</p>
+	<br>
+	<!--This is the footer-->
+	<div class = "footer">Oswaldo Cortes © 2019</div>
+	</body>
+</html>
